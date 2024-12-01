@@ -45,7 +45,7 @@ deb-src http://security.debian.org/debian-security bookworm-security contrib mai
 ```
 And do `apt update` from chrooted environment.
 
-Install all essential packages: `apt install -y coreutils file locales dialog vim sudo iproute2 openssh-server ntpdate ifupdown net-tools udev iputils-ping wget dosfstools unzip binutils libatomic1 e2fsprogs pciutils kmod`
+Install all essential packages: `apt install -y coreutils file locales dialog vim sudo iproute2 openssh-server ntpdate ifupdown net-tools udev iputils-ping wget dosfstools unzip binutils libatomic1 e2fsprogs pciutils kmod wpasupplicant iw`
 
 Reconfigure locales: `dpkg-reconfigure locales`
 

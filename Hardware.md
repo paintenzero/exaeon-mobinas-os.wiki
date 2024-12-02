@@ -11,6 +11,13 @@ GPIO0_C1 pin is used to switch USBC function from console to USB OTG:
 - HIGH - UART
 - LOW - USB OTG
 
+USBC signals are multiplexed with DisplayPort using PI3USB31532.
+
+Configuration of the signal muxing is set using GPIO:
+
+
+There is a PD chip TPS65987D that chooses USBC data and power modes.
+
 ## WiFi
 
 WiFi module installed on the board is connected to PCIe 2.0 bus. Wi-Fi chip is NXP PCIE9098.

@@ -6,6 +6,10 @@ By default UART is connected to USBC port on the board. It is subject to change 
 
 Default speed is 1500000.
 
+## LED
+
+GPIO0_B7 - green CPU LED
+
 ## USB port
 
 By default UART function is chosen. CPU uart port is 2.
